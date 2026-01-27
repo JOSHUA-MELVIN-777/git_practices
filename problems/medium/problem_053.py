@@ -8,6 +8,9 @@ Difficulty: Medium
 def run():
     x = 10
     y = 0
-    return x / y
+    try:
+        return x / y
+    except ZeroDivisionError:
+        return "Division by zero is not possible"
 
-run()
+print(run())
